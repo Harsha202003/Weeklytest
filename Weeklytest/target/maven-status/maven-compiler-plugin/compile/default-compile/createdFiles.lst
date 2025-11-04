@@ -1,0 +1,11 @@
+com\Weeklytest\controller\AssessmentController.class
+com\Weeklytest\dao\Assessmentdao.class
+com\Weeklytest\dao\Pythondao.class
+com\Weeklytest\dao\WeeklytestDao.class
+com\Weeklytest\dao\SqlConnInst.class
+com\Weeklytest\controller\PythonServlet.class
+com\Weeklytest\service\WeeklytestMappingImpl.class
+com\Weeklytest\bean\AssessmentDto.class
+com\Weeklytest\bean\WeeklyEntity.class
+com\Weeklytest\controller\JavaServlet.class
+com\Weeklytest\service\WeeklytestMapping.class
